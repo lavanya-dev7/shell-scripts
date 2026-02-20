@@ -1,4 +1,6 @@
 #!/bin/bash
+echo"****************************************"
+echo"Hello i changes in this for github"
 echo "Enter a num:"
 read num
 if [ $num -gt 10 ]
