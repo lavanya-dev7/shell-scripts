@@ -1,0 +1,2 @@
+ls: cannot access 'llaavs': No such file or directory
+ls: cannot access 'folderrrr': No such file or directory
